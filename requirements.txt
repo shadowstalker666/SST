@@ -1,0 +1,8 @@
+selenium
+beautifulsoup4
+lxml
+requests
+tqdm
+aiohttp
+aiofiles
+webdriver-manager
